@@ -66,9 +66,9 @@ class writeDic:
                 continue
             lst=lin.split('\t')
             theRegion=lst[region]
-            theContg=lst[contg].split('.')[0]
-            theGene,theGeneID=lst[gene].split('.')[0],lst[geneID]
-            theAcc=lst[acc].split('.')[0]
+            theContg=lst[contg].split(' ')[0]
+            theGene,theGeneID=lst[gene].split(' ')[0],lst[geneID]
+            theAcc=lst[acc].split(' ')[0]
 
             ST,ED,DIR=int(lst[contgSt]),int(lst[contgEd]),lst[contgOri]
 
