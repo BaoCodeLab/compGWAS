@@ -73,7 +73,7 @@ class writeDic:
             ST,ED,DIR=int(lst[contgSt]),int(lst[contgEd]),lst[contgOri]
 
             if theRegion=='CDS' and theAcc=='-':
-                continue
+                theAcc = theGeneID
 		
             if theRegion=='GENE' and theContg not in contg_dic:
                 contg_dic[theContg] =[(ST,ED,DIR,theGeneID,theGene)]  # each contig contains all genes on it.
