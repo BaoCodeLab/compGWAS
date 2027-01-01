@@ -91,7 +91,7 @@ class writeDic:
                 mol_dic[theGeneID]=['RNA']
                 RNA_dic[(theContg,theGeneID,theAcc)]=[(ST,ED,DIR,theGene)]  # This dictionary contains all non-coding RNAs and ranges
             elif theRegion.find('RNA')!=-1 and theGeneID in mol_dic:
-                RNA_dic[(theContg,theGeneID,theAcc)]=+[(ST,ED,DIR,theGene)]
+                RNA_dic[(theContg,theGeneID,theAcc)]+=[(ST,ED,DIR,theGene)]
 
 
             elif (theRegion=='UTR' or theRegion=='CDS') and theGeneID not in gene_dic: # This dictionary contains all coding genes and ranges
